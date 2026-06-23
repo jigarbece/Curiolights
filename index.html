@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Curio Lights PVT LTD — where curiosity lights the path. An engineering studio building elegant web, mobile and AI products." />
+  <meta name="theme-color" content="#f7f3ec" />
+  <title>Curio Lights PVT LTD — Curiosity Lights the Path</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__inner">
+      <img class="preloader__logo" src="assets/img/logo.png" alt="Curiolights" onerror="this.classList.add('noimg')" />
+      <span class="preloader__orb"></span>
+      <span class="preloader__word">Curiolights</span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav__brand">
+      <img class="nav__logo-img" src="assets/img/logo-mark.png" alt="" onerror="this.classList.add('noimg')" />
+      <span class="nav__logo-fallback" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="28" height="28">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#2a3fd0"/>
+              <stop offset="100%" stop-color="#6a32c9"/>
+            </linearGradient>
+          </defs>
+          <path d="M20 5a11 11 0 0 0-6 20v3a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-3A11 11 0 0 0 20 5z" fill="url(#g1)"/>
+          <path d="M30 14l4-2M30 20h4M30 26l4 2" stroke="#f6a02a" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="nav__name">Curio<span>lights</span></span>
+    </a>
+
+    <nav class="nav__links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#process">Process</a>
+      <a href="#contact" class="nav__cta">Start a project</a>
+    </nav>
+
+    <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <p class="hero__eyebrow reveal">Illuminating curiosity. Building solutions.</p>
+        <h1 class="hero__title">
+          <span class="reveal-line">Curiosity</span>
+          <span class="reveal-line"><em>lights</em> the path</span>
+          <span class="reveal-line">forward.</span>
+        </h1>
+        <p class="hero__lede reveal">
+          We're an engineering studio crafting elegant web, mobile and AI
+          products — built with the latest technology and a quiet obsession
+          for detail.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#work" class="btn btn--primary magnetic">See our work
+            <svg viewBox="0 0 24 24" width="17" height="17"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#contact" class="btn btn--ghost magnetic">Let's talk</a>
+        </div>
+      </div>
+
+      <div class="hero__meta reveal">
+        <div><span class="hero__meta-num">120+</span><span class="hero__meta-label">Projects shipped</span></div>
+        <div><span class="hero__meta-num">40+</span><span class="hero__meta-label">Global clients</span></div>
+        <div><span class="hero__meta-num">9 yrs</span><span class="hero__meta-label">Of craft</span></div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="strip" aria-hidden="true">
+      <div class="strip__track">
+        <span>React</span><i>✦</i><span>Next.js</span><i>✦</i><span>Flutter</span><i>✦</i><span>Node</span><i>✦</i><span>Python</span><i>✦</i><span>AWS</span><i>✦</i><span>TensorFlow</span><i>✦</i><span>Kubernetes</span><i>✦</i>
+        <span>React</span><i>✦</i><span>Next.js</span><i>✦</i><span>Flutter</span><i>✦</i><span>Node</span><i>✦</i><span>Python</span><i>✦</i><span>AWS</span><i>✦</i><span>TensorFlow</span><i>✦</i><span>Kubernetes</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <span class="tag reveal">01 — Who we are</span>
+      <div class="about__grid">
+        <h2 class="about__title reveal">
+          A small studio of builders, lighting paths
+          others can't yet see.
+        </h2>
+        <div class="about__col">
+          <p class="reveal">Curio Lights blends relentless curiosity with engineering discipline. We partner with founders and teams to turn ambitious ideas into resilient, beautiful, production-grade software.</p>
+          <p class="reveal">From a first sketch to a scaled platform, we stay close, ship fast, and sweat every detail — because the small things are what make products feel alive.</p>
+          <div class="about__stats">
+            <div class="reveal"><span class="num" data-count="99" data-suffix="%">0</span><small>Client retention</small></div>
+            <div class="reveal"><span class="num" data-count="12" data-suffix="">0</span><small>People in the team</small></div>
+            <div class="reveal"><span class="num" data-count="4" data-suffix="">0</span><small>Continents served</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <span class="tag reveal">02 — What we do</span>
+      <h2 class="section-title reveal">Capabilities, crafted with care.</h2>
+
+      <div class="services__list">
+        <article class="service reveal">
+          <span class="service__no">01</span>
+          <h3>Web Development</h3>
+          <p>Fast, accessible web apps & sites with Next.js, React and edge-native architectures.</p>
+          <ul><li>Next.js</li><li>React</li><li>Headless CMS</li></ul>
+        </article>
+        <article class="service reveal">
+          <span class="service__no">02</span>
+          <h3>Mobile Apps</h3>
+          <p>Cross-platform mobile that feels native, built with Flutter, React Native & Kotlin.</p>
+          <ul><li>Flutter</li><li>React Native</li><li>Swift</li></ul>
+        </article>
+        <article class="service reveal">
+          <span class="service__no">03</span>
+          <h3>AI &amp; Data</h3>
+          <p>LLM apps, RAG pipelines and ML systems — from prototype to scaled production.</p>
+          <ul><li>LLMs / RAG</li><li>PyTorch</li><li>Vector DBs</li></ul>
+        </article>
+        <article class="service reveal">
+          <span class="service__no">04</span>
+          <h3>Cloud &amp; DevOps</h3>
+          <p>Resilient cloud on AWS/GCP with Kubernetes, IaC and CI/CD that scales effortlessly.</p>
+          <ul><li>AWS / GCP</li><li>Kubernetes</li><li>Terraform</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="work" id="work">
+      <span class="tag reveal">03 — Selected work</span>
+      <h2 class="section-title reveal">Paths we've lit.</h2>
+
+      <div class="work__list">
+        <article class="project reveal" style="--accent:#d67a2c">
+          <figure class="project__shot">
+            <img src="assets/img/snaprain.jpg" alt="SnapRain" loading="lazy" onerror="this.closest('.project__shot').classList.add('noimg')" />
+            <span class="project__ph">SnapRain</span>
+          </figure>
+          <div class="project__body">
+            <span class="project__cat">Mobile · AI</span>
+            <h3>SnapRain</h3>
+            <p>A snap-and-share mobile experience with on-device AI that turns everyday moments into beautifully organised, instantly searchable memories.</p>
+            <ul class="project__stack"><li>Flutter</li><li>On-device ML</li><li>Firebase</li></ul>
+          </div>
+        </article>
+
+        <article class="project reveal" style="--accent:#4a8f7b">
+          <figure class="project__shot">
+            <img src="assets/img/vitalai.jpg" alt="VitalAI" loading="lazy" onerror="this.closest('.project__shot').classList.add('noimg')" />
+            <span class="project__ph">VitalAI</span>
+          </figure>
+          <div class="project__body">
+            <span class="project__cat">Health · AI</span>
+            <h3>VitalAI</h3>
+            <p>An AI health companion that connects wearables, surfaces meaningful trends, and delivers personalised, privacy-first insights people actually trust.</p>
+            <ul class="project__stack"><li>React Native</li><li>LLMs</li><li>HealthKit</li></ul>
+          </div>
+        </article>
+
+        <article class="project reveal" style="--accent:#7a5cc0">
+          <figure class="project__shot">
+            <img src="assets/img/shivaspeaks.jpg" alt="ShivaSpeaks" loading="lazy" onerror="this.closest('.project__shot').classList.add('noimg')" />
+            <span class="project__ph">ShivaSpeaks</span>
+          </figure>
+          <div class="project__body">
+            <span class="project__cat">Voice · AI</span>
+            <h3>ShivaSpeaks</h3>
+            <p>A conversational voice platform with natural, expressive speech — bringing devotional and storytelling content to life through generative audio.</p>
+            <ul class="project__stack"><li>Next.js</li><li>TTS / LLMs</li><li>WebAudio</li></ul>
+          </div>
+        </article>
+
+        <article class="project reveal" style="--accent:#c0463a">
+          <figure class="project__shot">
+            <img src="assets/img/youtube-automator.jpg" alt="YouTube Automator" loading="lazy" onerror="this.closest('.project__shot').classList.add('noimg')" />
+            <span class="project__ph">YouTube&nbsp;Automator</span>
+          </figure>
+          <div class="project__body">
+            <span class="project__cat">Automation · AI</span>
+            <h3>YouTube Automator</h3>
+            <p>An end-to-end pipeline that scripts, renders, captions and schedules video content — automating a creator's entire publishing workflow.</p>
+            <ul class="project__stack"><li>Python</li><li>FFmpeg</li><li>YouTube API</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process" id="process">
+      <span class="tag reveal">04 — How we work</span>
+      <h2 class="section-title reveal">From spark to lighthouse.</h2>
+      <div class="process__steps">
+        <div class="pstep reveal"><span>01</span><h3>Discover</h3><p>We dig into your goals and users, turning ambition into a sharp, validated brief.</p></div>
+        <div class="pstep reveal"><span>02</span><h3>Design</h3><p>Systems-driven UX and bold direction, prototyped fast and tested with real people.</p></div>
+        <div class="pstep reveal"><span>03</span><h3>Build</h3><p>Clean, tested, observable code shipped in tight iterations with you in the loop.</p></div>
+        <div class="pstep reveal"><span>04</span><h3>Scale</h3><p>We harden, monitor and optimise — so growth feels effortless and the lights stay on.</p></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <span class="tag reveal">05 — Let's build</span>
+      <h2 class="contact__title reveal">Have a path worth <em>lighting?</em></h2>
+      <p class="contact__lede reveal">Tell us what you're dreaming up. We reply within one business day.</p>
+
+      <form class="contact__form reveal" id="contactForm" novalidate>
+        <div class="field"><input type="text" id="name" name="name" required placeholder=" " /><label for="name">Your name</label></div>
+        <div class="field"><input type="email" id="email" name="email" required placeholder=" " /><label for="email">Email address</label></div>
+        <div class="field field--full"><textarea id="message" name="message" rows="4" required placeholder=" "></textarea><label for="message">Tell us about your project</label></div>
+        <button type="submit" class="btn btn--primary magnetic">Send message
+          <svg viewBox="0 0 24 24" width="17" height="17"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="contact__status" id="formStatus" role="status"></p>
+      </form>
+
+      <div class="contact__direct reveal">
+        <a href="mailto:info@curiolights.com">info@curiolights.com</a>
+        <span>·</span>
+        <a href="#">India</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="nav__name">Curio Lights</span>
+        <p>Curiosity lights the path. An engineering studio building elegant web, mobile &amp; AI products.</p>
+      </div>
+      <div class="footer__cols">
+        <div><span>Company</span><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a></div>
+        <div><span>Social</span><a href="#">LinkedIn</a><a href="#">GitHub</a><a href="#">Dribbble</a></div>
+        <div><span>Reach us</span><a href="mailto:info@curiolights.com">info@curiolights.com</a><a href="#">India</a></div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year"></span> Curio Lights PVT LTD. All rights reserved.</span>
+      <span>Crafted with curiosity ✦</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

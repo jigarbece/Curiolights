@@ -1,0 +1,10 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Dependencies (none required to run, but just in case)
+node_modules/
+
+# Local tooling
+.claude/
